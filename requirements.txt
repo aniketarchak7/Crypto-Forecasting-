@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+statsmodels
+yfinance==0.2.18
+multitasking==0.0.11
+prophet
+tensorflow
